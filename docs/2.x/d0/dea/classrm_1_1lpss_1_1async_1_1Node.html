@@ -201,10 +201,10 @@ Protected 属性</h2></td></tr>
 <tr class="memdesc:a1ded25e7f1200241144308b3e00ec2b1"><td class="mdescLeft">&#160;</td><td class="mdescRight">异步 IO 上下文  <br /></td></tr>
 <tr class="memitem:a9352ea3132959104fcf268f5ddc9bc77" id="r_a9352ea3132959104fcf268f5ddc9bc77"><td class="memItemLeft">std::unordered_map&lt; Guid, NodeStorageInfo, GuidHash &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a9352ea3132959104fcf268f5ddc9bc77">_discovered_nodes</a> {}</td></tr>
 <tr class="memdesc:a9352ea3132959104fcf268f5ddc9bc77"><td class="mdescLeft">&#160;</td><td class="mdescRight">已发现的节点列表  <br /></td></tr>
-<tr class="memitem:ac7551c742b0bbbb72ab003b5818dc9ee" id="r_ac7551c742b0bbbb72ab003b5818dc9ee"><td class="memItemLeft">std::unordered_map&lt; std::string, DataWriterBase::ptr &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ac7551c742b0bbbb72ab003b5818dc9ee">_local_writers</a> {}</td></tr>
-<tr class="memdesc:ac7551c742b0bbbb72ab003b5818dc9ee"><td class="mdescLeft">&#160;</td><td class="mdescRight">已注册的 Writers 列表  <br /></td></tr>
-<tr class="memitem:a6bdd1813a01271a6c8495b93fb3d4e9f" id="r_a6bdd1813a01271a6c8495b93fb3d4e9f"><td class="memItemLeft">std::unordered_map&lt; std::string, DataReaderBase::ptr &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a6bdd1813a01271a6c8495b93fb3d4e9f">_local_readers</a> {}</td></tr>
-<tr class="memdesc:a6bdd1813a01271a6c8495b93fb3d4e9f"><td class="mdescLeft">&#160;</td><td class="mdescRight">已注册的 Readers 列表  <br /></td></tr>
+<tr class="memitem:a542f3917b208a955e2bc8a0b31459f73" id="r_a542f3917b208a955e2bc8a0b31459f73"><td class="memItemLeft">std::map&lt; std::string, DataWriterBase::ptr &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a542f3917b208a955e2bc8a0b31459f73">_local_writers</a> {}</td></tr>
+<tr class="memdesc:a542f3917b208a955e2bc8a0b31459f73"><td class="mdescLeft">&#160;</td><td class="mdescRight">已注册的 Writers 列表  <br /></td></tr>
+<tr class="memitem:a7f3e54ac2f1dd6f3277480c37ab5cbfd" id="r_a7f3e54ac2f1dd6f3277480c37ab5cbfd"><td class="memItemLeft">std::map&lt; std::string, DataReaderBase::ptr &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a7f3e54ac2f1dd6f3277480c37ab5cbfd">_local_readers</a> {}</td></tr>
+<tr class="memdesc:a7f3e54ac2f1dd6f3277480c37ab5cbfd"><td class="mdescLeft">&#160;</td><td class="mdescRight">已注册的 Readers 列表  <br /></td></tr>
 <tr class="memitem:aec419465f4052e91d6dd09a65b9c6d3b" id="r_aec419465f4052e91d6dd09a65b9c6d3b"><td class="memItemLeft">std::unordered_map&lt; std::string, DiscoveredWriterStorageInfo &gt;&#160;</td><td class="memItemRight"><a class="el" href="#aec419465f4052e91d6dd09a65b9c6d3b">_discovered_writers</a> {}</td></tr>
 <tr class="memdesc:aec419465f4052e91d6dd09a65b9c6d3b"><td class="mdescLeft">&#160;</td><td class="mdescRight">已发现的 Writers 列表  <br /></td></tr>
 <tr class="memitem:a7710239f22b9b159dc206e8045d47bde" id="r_a7710239f22b9b159dc206e8045d47bde"><td class="memItemLeft">std::unordered_map&lt; std::string, DiscoveredReaderStorageInfo &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a7710239f22b9b159dc206e8045d47bde">_discovered_readers</a> {}</td></tr>
@@ -214,7 +214,8 @@ Protected 属性</h2></td></tr>
 <div class="textblock"><p>轻量级发布订阅服务异步节点 </p>
 <ul>
 <li>内置节点发现协议 NDP (<a class="el" href="../../d0/dea/classrm_1_1lpss_1_1async_1_1Node.html" title="轻量级发布订阅服务异步节点">Node</a> Discovery Protocol)，用于节点间的自动发现与通信</li>
-<li>内置通信端点发现协议 EDP (<a class="el" href="../../dc/db5/classrm_1_1Endpoint.html" title="端点">Endpoint</a> Discovery Protocol)，用于发布者与订阅者间的自动发现与通信 <dl class="section see"><dt>参见</dt><dd>详情见 <a class="el" href="../../d3/d8e/tutorial_modules_lpss.html" title="轻量发布订阅服务 —— LPSS">轻量发布订阅服务 —— LPSS</a> </dd></dl>
+<li>内置通信端点发现协议 EDP (<a class="el" href="../../dc/db5/classrm_1_1Endpoint.html" title="端点">Endpoint</a> Discovery Protocol)，用于发布者与订阅者间的自动发现与通信 <dl class="section note"><dt>注解</dt><dd>节点运行期间，请在事件循环线程调用其接口 </dd></dl>
+<dl class="section see"><dt>参见</dt><dd>详情见 <a class="el" href="../../d3/d8e/tutorial_modules_lpss.html" title="轻量发布订阅服务 —— LPSS">轻量发布订阅服务 —— LPSS</a> </dd></dl>
 </li>
 </ul>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">构造及析构函数说明</h2>
@@ -800,8 +801,8 @@ template&lt;typename MsgType&gt; </div>
 
 </div>
 </div>
-<a id="a6bdd1813a01271a6c8495b93fb3d4e9f" name="a6bdd1813a01271a6c8495b93fb3d4e9f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6bdd1813a01271a6c8495b93fb3d4e9f">&#9670;&#160;</a></span>_local_readers</h2>
+<a id="a7f3e54ac2f1dd6f3277480c37ab5cbfd" name="a7f3e54ac2f1dd6f3277480c37ab5cbfd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7f3e54ac2f1dd6f3277480c37ab5cbfd">&#9670;&#160;</a></span>_local_readers</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -810,7 +811,7 @@ template&lt;typename MsgType&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">std::unordered_map&lt;std::string, DataReaderBase::ptr&gt; rm::lpss::async::Node::_local_readers {}</td>
+          <td class="memname">std::map&lt;std::string, DataReaderBase::ptr&gt; rm::lpss::async::Node::_local_readers {}</td>
         </tr>
       </table>
   </td>
@@ -824,8 +825,8 @@ template&lt;typename MsgType&gt; </div>
 
 </div>
 </div>
-<a id="ac7551c742b0bbbb72ab003b5818dc9ee" name="ac7551c742b0bbbb72ab003b5818dc9ee"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac7551c742b0bbbb72ab003b5818dc9ee">&#9670;&#160;</a></span>_local_writers</h2>
+<a id="a542f3917b208a955e2bc8a0b31459f73" name="a542f3917b208a955e2bc8a0b31459f73"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a542f3917b208a955e2bc8a0b31459f73">&#9670;&#160;</a></span>_local_writers</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -834,7 +835,7 @@ template&lt;typename MsgType&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">std::unordered_map&lt;std::string, DataWriterBase::ptr&gt; rm::lpss::async::Node::_local_writers {}</td>
+          <td class="memname">std::map&lt;std::string, DataWriterBase::ptr&gt; rm::lpss::async::Node::_local_writers {}</td>
         </tr>
       </table>
   </td>

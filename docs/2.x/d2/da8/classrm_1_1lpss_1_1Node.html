@@ -188,10 +188,10 @@ Protected 属性</h2></td></tr>
 <tr class="memdesc:ae4ae7e9d39c7e3b249ae3d3f576a2ee7"><td class="mdescLeft">&#160;</td><td class="mdescRight">已发现的节点列表  <br /></td></tr>
 <tr class="memitem:a86b5b6886104211984254977ca18cd37" id="r_a86b5b6886104211984254977ca18cd37"><td class="memItemLeft">std::shared_mutex&#160;</td><td class="memItemRight"><a class="el" href="#a86b5b6886104211984254977ca18cd37">_local_mtx</a> {}</td></tr>
 <tr class="memdesc:a86b5b6886104211984254977ca18cd37"><td class="mdescLeft">&#160;</td><td class="mdescRight">本地实体读写锁  <br /></td></tr>
-<tr class="memitem:a0cbae45ba24020f96fe57bdfb3e59ab5" id="r_a0cbae45ba24020f96fe57bdfb3e59ab5"><td class="memItemLeft">std::unordered_map&lt; std::string, DataWriterBase::ptr &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a0cbae45ba24020f96fe57bdfb3e59ab5">_local_writers</a> {}</td></tr>
-<tr class="memdesc:a0cbae45ba24020f96fe57bdfb3e59ab5"><td class="mdescLeft">&#160;</td><td class="mdescRight">已注册的 Writers 列表  <br /></td></tr>
-<tr class="memitem:ab9c2831c827c81a775b671c4c6b6760c" id="r_ab9c2831c827c81a775b671c4c6b6760c"><td class="memItemLeft">std::unordered_map&lt; std::string, DataReaderBase::ptr &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ab9c2831c827c81a775b671c4c6b6760c">_local_readers</a> {}</td></tr>
-<tr class="memdesc:ab9c2831c827c81a775b671c4c6b6760c"><td class="mdescLeft">&#160;</td><td class="mdescRight">已注册的 Readers 列表  <br /></td></tr>
+<tr class="memitem:ab0b33addcda9bd476c71363a96dcd9c6" id="r_ab0b33addcda9bd476c71363a96dcd9c6"><td class="memItemLeft">std::map&lt; std::string, DataWriterBase::ptr &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ab0b33addcda9bd476c71363a96dcd9c6">_local_writers</a> {}</td></tr>
+<tr class="memdesc:ab0b33addcda9bd476c71363a96dcd9c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">已注册的 Writers 列表  <br /></td></tr>
+<tr class="memitem:ad1f9f27a504354e1f40f5ae936d0c97a" id="r_ad1f9f27a504354e1f40f5ae936d0c97a"><td class="memItemLeft">std::map&lt; std::string, DataReaderBase::ptr &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ad1f9f27a504354e1f40f5ae936d0c97a">_local_readers</a> {}</td></tr>
+<tr class="memdesc:ad1f9f27a504354e1f40f5ae936d0c97a"><td class="mdescLeft">&#160;</td><td class="mdescRight">已注册的 Readers 列表  <br /></td></tr>
 <tr class="memitem:a5cc45916590203720bc9de99b64070e2" id="r_a5cc45916590203720bc9de99b64070e2"><td class="memItemLeft">std::shared_mutex&#160;</td><td class="memItemRight"><a class="el" href="#a5cc45916590203720bc9de99b64070e2">_discovered_mtx</a> {}</td></tr>
 <tr class="memdesc:a5cc45916590203720bc9de99b64070e2"><td class="mdescLeft">&#160;</td><td class="mdescRight">已发现实体读写锁  <br /></td></tr>
 <tr class="memitem:a8c8b6bfc295ce20e59994c9c58a1edf5" id="r_a8c8b6bfc295ce20e59994c9c58a1edf5"><td class="memItemLeft">std::unordered_map&lt; std::string, DiscoveredWriterStorageInfo &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a8c8b6bfc295ce20e59994c9c58a1edf5">_discovered_writers</a> {}</td></tr>
@@ -608,8 +608,8 @@ template&lt;typename MsgType&gt; </div>
 
 </div>
 </div>
-<a id="ab9c2831c827c81a775b671c4c6b6760c" name="ab9c2831c827c81a775b671c4c6b6760c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab9c2831c827c81a775b671c4c6b6760c">&#9670;&#160;</a></span>_local_readers</h2>
+<a id="ad1f9f27a504354e1f40f5ae936d0c97a" name="ad1f9f27a504354e1f40f5ae936d0c97a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad1f9f27a504354e1f40f5ae936d0c97a">&#9670;&#160;</a></span>_local_readers</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -618,7 +618,7 @@ template&lt;typename MsgType&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">std::unordered_map&lt;std::string, DataReaderBase::ptr&gt; rm::lpss::Node::_local_readers {}</td>
+          <td class="memname">std::map&lt;std::string, DataReaderBase::ptr&gt; rm::lpss::Node::_local_readers {}</td>
         </tr>
       </table>
   </td>
@@ -632,8 +632,8 @@ template&lt;typename MsgType&gt; </div>
 
 </div>
 </div>
-<a id="a0cbae45ba24020f96fe57bdfb3e59ab5" name="a0cbae45ba24020f96fe57bdfb3e59ab5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0cbae45ba24020f96fe57bdfb3e59ab5">&#9670;&#160;</a></span>_local_writers</h2>
+<a id="ab0b33addcda9bd476c71363a96dcd9c6" name="ab0b33addcda9bd476c71363a96dcd9c6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab0b33addcda9bd476c71363a96dcd9c6">&#9670;&#160;</a></span>_local_writers</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -642,7 +642,7 @@ template&lt;typename MsgType&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">std::unordered_map&lt;std::string, DataWriterBase::ptr&gt; rm::lpss::Node::_local_writers {}</td>
+          <td class="memname">std::map&lt;std::string, DataWriterBase::ptr&gt; rm::lpss::Node::_local_writers {}</td>
         </tr>
       </table>
   </td>

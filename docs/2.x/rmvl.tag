@@ -8918,17 +8918,17 @@
       <arglist></arglist>
     </member>
     <member kind="variable" protection="protected">
-      <type>std::unordered_map&lt; std::string, DataWriterBase::ptr &gt;</type>
+      <type>std::map&lt; std::string, DataWriterBase::ptr &gt;</type>
       <name>_local_writers</name>
       <anchorfile>d0/dea/classrm_1_1lpss_1_1async_1_1Node.html</anchorfile>
-      <anchor>ac7551c742b0bbbb72ab003b5818dc9ee</anchor>
+      <anchor>a542f3917b208a955e2bc8a0b31459f73</anchor>
       <arglist></arglist>
     </member>
     <member kind="variable" protection="protected">
-      <type>std::unordered_map&lt; std::string, DataReaderBase::ptr &gt;</type>
+      <type>std::map&lt; std::string, DataReaderBase::ptr &gt;</type>
       <name>_local_readers</name>
       <anchorfile>d0/dea/classrm_1_1lpss_1_1async_1_1Node.html</anchorfile>
-      <anchor>a6bdd1813a01271a6c8495b93fb3d4e9f</anchor>
+      <anchor>a7f3e54ac2f1dd6f3277480c37ab5cbfd</anchor>
       <arglist></arglist>
     </member>
     <member kind="variable" protection="protected">
@@ -9027,17 +9027,17 @@
       <arglist></arglist>
     </member>
     <member kind="variable" protection="protected">
-      <type>std::unordered_map&lt; std::string, DataWriterBase::ptr &gt;</type>
+      <type>std::map&lt; std::string, DataWriterBase::ptr &gt;</type>
       <name>_local_writers</name>
       <anchorfile>d2/da8/classrm_1_1lpss_1_1Node.html</anchorfile>
-      <anchor>a0cbae45ba24020f96fe57bdfb3e59ab5</anchor>
+      <anchor>ab0b33addcda9bd476c71363a96dcd9c6</anchor>
       <arglist></arglist>
     </member>
     <member kind="variable" protection="protected">
-      <type>std::unordered_map&lt; std::string, DataReaderBase::ptr &gt;</type>
+      <type>std::map&lt; std::string, DataReaderBase::ptr &gt;</type>
       <name>_local_readers</name>
       <anchorfile>d2/da8/classrm_1_1lpss_1_1Node.html</anchorfile>
-      <anchor>ab9c2831c827c81a775b671c4c6b6760c</anchor>
+      <anchor>ad1f9f27a504354e1f40f5ae936d0c97a</anchor>
       <arglist></arglist>
     </member>
     <member kind="variable" protection="protected">
